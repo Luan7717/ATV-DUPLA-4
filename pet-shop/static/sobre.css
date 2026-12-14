@@ -9,6 +9,7 @@ h1{
     font-size: 40px;
     font-family: fantasy;
     margin: 40px;
+    color: #fffdfd;
 }
 
 img{
@@ -20,13 +21,13 @@ img{
 p{
     text-align: center;
     font-size: 15px;
-    color: rgb(5, 61, 182);
+    color: rgb(255, 255, 255);
 }
 
 p{
     text-align: center;
     font-size: 20px;
-    color: darkblue;
+    color: rgb(255, 255, 255);
 }
 
 footer{
@@ -42,7 +43,7 @@ nav{
     position: fixed;
     width: 100%;
     top: 0;
-    color: #000000;
+    color: #fffdfd;
 }
 
 body{
@@ -78,4 +79,8 @@ nav a {
 nav a:hover {
     color: #3aff3a;
     transform: scale(1.1);
+}
+
+.pagina-sobre{
+    background-image: url(../static/img/Fundo\ Pet\ Shop\ Azul\ e\ Amarelo.png);
 }
