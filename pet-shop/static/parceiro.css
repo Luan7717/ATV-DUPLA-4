@@ -1,0 +1,76 @@
+/* reset do navegador */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    font-size: 40px;
+    font-family: fantasy;
+    margin: 45px;
+    color: rgb(255, 255, 255);
+}
+
+img{
+    display: flex;
+    max-width: 50%;
+    margin: 5px auto;
+}
+
+p{
+    text-align: center;
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+}
+
+footer{
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+nav{
+    padding: 5px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    color: #eeeeee;
+}
+
+body{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Organização dos links */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+}
+
+/* Estilo dos links */
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+nav a:hover {
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+.pagina-parceiros{
+    background-image: url(../static/img/Banner\ Vibrante\ de\ Marcas\ Pet\ e\ Pets\ Fofos.png);
+}
