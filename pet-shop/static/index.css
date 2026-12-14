@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('../static/img/pet_shop_background_1920x1080\ \(1\).png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.img2 {
+    display: flex;
+    max-width: 31%;
+    height: auto;
+    margin: 1px auto;
+}
+
+img {
+    display: flex;
+    max-width: 42%;
+    height: auto;
+    margin: 20px auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 60px;
+    font-family: system-ui;
+}
+
+p {
+    text-align: center;
+    font-size: 15px;
+    position: relative;
+    top:90px;
+    color: rgb(97, 97, 236)
+}
+
+header {
+    background-color: #0756b9;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: yellow;
+}
