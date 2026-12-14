@@ -77,7 +77,7 @@ nav a {
 
 /* Efeito ao passar o mouse */
 nav a:hover {
-    color: #3aff3a;
+    color: #ffffff;
     transform: scale(1.1);
 }
 
